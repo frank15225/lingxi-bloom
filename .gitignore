@@ -1,4 +1,4 @@
-# Only publish the static site and reviewed dependencies
+# Publish reviewed site and hardware files only
 /*
 !/.gitignore
 !/index.html
@@ -26,3 +26,21 @@
 !/vendor/ort.wasm.min.js
 !/vendor/ort-wasm-simd.wasm
 !/vendor/enet_b2_7.onnx
+
+# Hardware allowlist
+!/hardware/
+/hardware/**
+!/hardware/cad/
+!/hardware/images/
+!/hardware/firmware/
+!/hardware/firmware/bloom_huajian_uno_lcd_fix/
+!/hardware/README.md
+!/hardware/cad/Base_X30.stl
+!/hardware/cad/Base_X30.stp
+!/hardware/cad/Bloom.cs
+!/hardware/cad/Lid.stl
+!/hardware/cad/Lid.stp
+!/hardware/images/front.png
+!/hardware/images/tft.svg
+!/hardware/images/uno.svg
+!/hardware/firmware/bloom_huajian_uno_lcd_fix/bloom_huajian_uno_lcd_fix.ino
